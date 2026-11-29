@@ -49,7 +49,7 @@ remynd search "stripe webhook"
 
 # More results (positional or --limit, max 1000)
 remynd search "design review" 100
-remynd search "design review" --limit 200
+remynd search "design review" --limit 200   # (Mac)
 
 # A hit gives you a timestamp. Read the screen text around it:
 remynd text "2026-11-20 14:05" "2026-11-20 14:20"
@@ -86,7 +86,7 @@ remynd apps 30     # last 30 days
 ```bash
 remynd now          # app and window in focus at the latest recorded moment
 remynd recent       # last 2 hours of activity, last 30 minutes of screen text
-remynd recent 60    # last 60 minutes for every section
+remynd recent 60    # last 60 minutes for every section (Mac)
 ```
 
 ## Search what was said on a call
